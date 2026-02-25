@@ -1,0 +1,28 @@
+:root {
+  --saeg-green-primary: #0c7a2b;
+  --saeg-green-soft: #2fb34f;
+  --saeg-green-dark: #05561d;
+  --dept-logistics: #1e5eff;
+  --dept-qhse: #ff8c1a;
+  --dept-security: #d72323;
+  --dept-admin: #2b9b63;
+  --dept-neutral: #64748b;
+  --surface: rgba(255, 255, 255, 0.9);
+  --surface-alt: rgba(255, 255, 255, 0.75);
+  --surface-dark: rgba(14, 22, 16, 0.84);
+  --text: #101828;
+  --text-muted: #667085;
+  --line: rgba(16, 24, 40, 0.08);
+  --overlay-strong: rgba(7, 14, 10, 0.64);
+  --overlay-soft: rgba(7, 14, 10, 0.38);
+  --safe-bottom: env(safe-area-inset-bottom);
+}
+
+.dark {
+  --surface: rgba(16, 21, 18, 0.88);
+  --surface-alt: rgba(16, 21, 18, 0.75);
+  --text: #f5f7fa;
+  --text-muted: #c6ced8;
+  --line: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}

@@ -1,0 +1,20 @@
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NPM_VERSION = "11"
+
+# Next.js App Router + API routes are auto-detected by Netlify.
+# Leave the publish directory to Netlify's Next.js runtime.
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+

@@ -1,0 +1,55 @@
+@import "../styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    linear-gradient(180deg, rgba(5, 16, 9, 0.15), rgba(5, 16, 9, 0.55)),
+    url("/images/stitch/guide-terrain-cover.png") center / cover no-repeat fixed;
+}
+
+main {
+  min-height: 100dvh;
+}
+
+.glass {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--line);
+}
+
+.glass-strong {
+  background: var(--surface-dark);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.safe-bottom {
+  padding-bottom: calc(84px + var(--safe-bottom));
+}
+
+.text-shadow {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}

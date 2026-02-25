@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Protocoles Visuels QHSE - SAEG</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2E7D32", // Green from the logo
+              secondary: "#8BC34A", // Lighter green from logo
+              alert: "#FF9800", // Safety orange mentioned in prompt
+              danger: "#D32F2F", // Red for severe warnings
+              "background-light": "#F8FAF8",
+              "background-dark": "#121812",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1E241E",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "12px",
+              "xl": "16px",
+              "2xl": "24px",
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+              'glow': '0 0 15px rgba(46, 125, 50, 0.3)',
+            }
+          },
+        },
+      };
+    </script>
+<style>.toggle-checkbox:checked {
+            right: 0;
+            border-color: #2E7D32;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #2E7D32;
+        }html { scroll-behavior: smooth; }body { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-body antialiased min-h-screen">
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+<div class="px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-white p-1 shadow-sm flex items-center justify-center overflow-hidden">
+<img alt="Logo SAEG - Société d'Agriculture et d'Élevage du Gabon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPVTyCX8WV-TAp-XOH06Ni7kGWGEnTG2iC36gcOuQhl3n2damxwbKV0qOutO6kiSZO4bmtFnGDx4Ya-hFAUJMsJDaH42LvsE8SDshM0WjGLVKtTnnIKOWoZFtBJ4L8yRNUYNb7Pm0DRDhSCVj7zmULYZbMHTsnbO-4bw9-_Sttm_iqsoDdghektpLgGd0fkgaeJl-HkBztBPVnkt7SsNRsNY_8KoXZSPUFHiw56Zx0VXumkB-meWs5u-arxOmvs9Au8njJV1EZJIM"/>
+</div>
+<div>
+<h1 class="text-sm font-bold text-primary tracking-wide">SAEG QHSE</h1>
+<p class="text-xs text-gray-500 dark:text-gray-400">Marchés Éphémères</p>
+</div>
+</div>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-gray-600 dark:text-gray-300">notifications_none</span>
+</button>
+</div>
+<div class="w-full h-1 bg-gray-200 dark:bg-gray-800">
+<div class="h-full bg-primary w-1/4 rounded-r-full"></div>
+</div>
+</header>
+<main class="px-4 py-6 max-w-md mx-auto space-y-8">
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-5 shadow-soft border border-gray-100 dark:border-gray-800">
+<h2 class="text-lg font-bold mb-2">Protocoles d'Hygiène</h2>
+<p class="text-sm text-gray-600 dark:text-gray-400 mb-4">
+                Veuillez compléter la liste de contrôle avant l'ouverture de votre stand.
+            </p>
+<div class="flex items-center gap-2 text-xs font-medium px-3 py-1 bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400 rounded-full w-fit">
+<span class="material-icons-round text-sm">schedule</span>
+<span>Mise à jour: 07:45 AM</span>
+</div>
+</div>
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">1</div>
+<h3 class="font-bold text-lg">Hygiène des mains</h3>
+</div>
+<span class="text-xs font-medium text-gray-400">Obligatoire</span>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="bg-blue-50 dark:bg-blue-900/10 p-6 flex justify-center items-center">
+<span class="material-icons-round text-6xl text-blue-500">wash</span>
+</div>
+<div class="p-5">
+<p class="text-sm mb-4">Lavage des mains avec solution hydroalcoolique ou eau et savon pendant 30 secondes.</p>
+<label class="flex items-center justify-between p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="text-sm font-medium">Gel hydroalcoolique disponible</span>
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-gray-300 dark:border-gray-600 dark:bg-gray-700" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="bg-alert/10 border-l-4 border-alert p-4 rounded-r-lg flex gap-3">
+<span class="material-icons-round text-alert">warning_amber</span>
+<div>
+<h4 class="text-sm font-bold text-alert uppercase tracking-wider text-xs mb-1">Point Critique</h4>
+<p class="text-xs text-gray-700 dark:text-gray-300">Renouveler le lavage après chaque manipulation d'argent.</p>
+</div>
+</div>
+</section>
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">2</div>
+<h3 class="font-bold text-lg">Contrôle Température</h3>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="bg-red-50 dark:bg-red-900/10 p-6 flex justify-center items-center">
+<span class="material-icons-round text-6xl text-red-500">thermostat</span>
+</div>
+<div class="p-5">
+<p class="text-sm mb-4">Vérifier la température des glacières et des produits sensibles.</p>
+<div class="space-y-2">
+<label class="flex items-center justify-between p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="text-sm font-medium">Thermomètre fonctionnel</span>
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-gray-300 dark:border-gray-600 dark:bg-gray-700" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="text-sm font-medium">T &lt; 4°C (Produits frais)</span>
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-gray-300 dark:border-gray-600 dark:bg-gray-700" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">3</div>
+<h3 class="font-bold text-lg">Tri des Déchets</h3>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="bg-green-50 dark:bg-green-900/10 p-6 flex justify-center items-center">
+<span class="material-icons-round text-6xl text-secondary">recycling</span>
+</div>
+<div class="p-5">
+<p class="text-sm mb-4">Séparer les déchets organiques des plastiques et cartons.</p>
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium">Poubelles identifiées</span>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer border-gray-300" id="toggle-waste" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle-waste"></label>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-red-50 dark:bg-red-900/20 border border-danger/30 rounded-lg p-4">
+<div class="flex gap-3 mb-2">
+<span class="material-icons-round text-danger">report_problem</span>
+<h4 class="text-sm font-bold text-danger uppercase tracking-wider text-xs pt-0.5">Non Conformité</h4>
+</div>
+<p class="text-xs text-gray-700 dark:text-gray-300 pl-9">
+                    Interdiction absolue de laisser des déchets organiques au sol. Risque de contamination croisée.
+                </p>
+</div>
+</section>
+<section class="space-y-3 pb-8">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">4</div>
+<h3 class="font-bold text-lg">Nettoyage du Stand</h3>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl overflow-hidden shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="bg-amber-50 dark:bg-amber-900/10 p-6 flex justify-center items-center">
+<span class="material-icons-round text-6xl text-amber-400">cleaning_services</span>
+</div>
+<div class="p-5">
+<label class="flex items-center justify-between p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="text-sm font-medium">Surface nettoyée</span>
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-gray-300 dark:border-gray-600 dark:bg-gray-700" type="checkbox"/>
+</label>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-6 right-6 z-40">
+<button class="bg-primary hover:bg-green-700 text-white w-14 h-14 rounded-full shadow-glow flex items-center justify-center transition-transform hover:scale-105 active:scale-95">
+<span class="material-icons-round text-2xl">check</span>
+</button>
+</div>
+<nav class="fixed bottom-0 w-full bg-white dark:bg-card-dark border-t border-gray-200 dark:border-gray-800 pb-safe z-30">
+<div class="flex justify-around items-center h-16 px-2">
+<button class="flex flex-col items-center justify-center w-full h-full text-primary">
+<span class="material-icons-round">assignment</span>
+<span class="text-[10px] font-medium mt-1">Protocoles</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">
+<span class="material-icons-round">history</span>
+<span class="text-[10px] font-medium mt-1">Historique</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">
+<span class="material-icons-round">person</span>
+<span class="text-[10px] font-medium mt-1">Profil</span>
+</button>
+</div>
+</nav>
+<div class="h-20 w-full"></div>
+
+</body></html>

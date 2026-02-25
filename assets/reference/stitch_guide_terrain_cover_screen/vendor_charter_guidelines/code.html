@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Charte Vendeur - SAEG</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#15803d", // Green-700 matching the logo's dark green
+                        secondary: "#84cc16", // Lime-500 matching the logo's light green
+                        accent: "#eab308", // Yellow-500 matching the sun in the logo
+                        "background-light": "#f3f4f6", // Gray-100
+                        "background-dark": "#111827", // Gray-900
+                        "card-light": "#ffffff",
+                        "card-dark": "#1f2937",
+                        "text-light": "#1f2937",
+                        "text-dark": "#f9fafb",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        xl: "1rem",
+                        "2xl": "1.5rem",
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 15px rgba(132, 204, 22, 0.3)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>
+        .ios-notch-padding {
+            padding-top: max(12px, env(safe-area-inset-top));
+        }
+        .ios-bottom-padding {
+            padding-bottom: max(20px, env(safe-area-inset-bottom));
+        }
+        .blur-backdrop {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body text-text-light dark:text-text-dark min-h-screen flex flex-col transition-colors duration-300 antialiased selection:bg-secondary selection:text-white">
+<header class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 blur-backdrop border-b border-gray-200 dark:border-gray-800 ios-notch-padding">
+<div class="px-5 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-gray-600 dark:text-gray-300">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-gray-900 dark:text-white">Charte Vendeur</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-primary transition-colors">
+<span class="material-icons-round">info</span>
+</button>
+</div>
+</header>
+<main class="flex-1 px-5 pt-6 pb-24 max-w-lg mx-auto w-full">
+<div class="mb-8 flex flex-col items-center text-center space-y-4">
+<div class="relative w-24 h-24 bg-white rounded-full p-2 shadow-soft dark:bg-gray-800">
+<img alt="Logo Société d'Agriculture et d'Élevage du Gabon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0ZHQaXyp8rUj1UeVBeHMJf4nFP_DEH-kdUyfCSTNoHQz0MW29CZGIJYMFCFqnPnYw5rqmm0-WC5x5l3afT5TaZgWrhKESITPHIOD40hNDTEClIUVLmSe1wciIJrvinn0LrZgSrMNYY264Dzit5OSEhTkIGoFH3e_NMa9FV2gpq-AyIOBy0FHMP_R4joDjrX9sMo_ym7A0hKmcj_pXpCObxUT1P9-ZaN7Hqh193y8qbZ7yAyfsrQFqSnTLwLl6a2dOhbi3jbBdOoI"/>
+</div>
+<div>
+<h2 class="text-2xl font-bold text-primary mb-1">SAEG</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium uppercase tracking-wider">Guide Opérationnel</p>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed max-w-xs">
+                Le respect de ces règles garantit la qualité et la sécurité de nos marchés éphémères.
+            </p>
+</div>
+<div class="grid grid-cols-1 gap-4 mb-8">
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 flex items-start gap-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center">
+<span class="material-icons-round text-blue-600 dark:text-blue-400">badge</span>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Badge Obligatoire</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Le badge vendeur doit être porté visiblement durant toute la durée du marché.</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 flex items-start gap-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+<span class="material-icons-round text-green-600 dark:text-green-400">payments</span>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Prix Affichés</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Chaque produit doit avoir une étiquette de prix claire et lisible en FCFA.</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 flex items-start gap-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-accent/20 dark:bg-accent/10 flex items-center justify-center">
+<span class="material-icons-round text-yellow-700 dark:text-yellow-500">verified</span>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Produits Conformes</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Seuls les produits locaux et validés par le comité SAEG sont autorisés.</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 flex items-start gap-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center">
+<span class="material-icons-round text-purple-600 dark:text-purple-400">face</span>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Attitude Pro</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Courtoisie et hygiène irréprochable sont exigées envers les clients.</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-xl p-4 flex items-start gap-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center">
+<span class="material-icons-round text-orange-600 dark:text-orange-400">schedule</span>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Respect Horaires</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Installation terminée avant 8h00. Fermeture après 18h00 uniquement.</p>
+</div>
+</div>
+</div>
+<div class="relative bg-red-50 dark:bg-red-900/20 border-2 border-red-100 dark:border-red-900/50 rounded-2xl p-6 overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-10 rotate-12">
+<span class="material-icons-round text-9xl text-red-600 dark:text-red-400">gavel</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-icons-round text-red-600 dark:text-red-400">warning</span>
+<h3 class="text-lg font-bold text-red-700 dark:text-red-400 uppercase tracking-wide">Sanctions</h3>
+</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-red-200 dark:bg-red-800/40 text-red-700 dark:text-red-300 flex items-center justify-center text-xs font-bold">1</span>
+<p class="text-sm text-red-900 dark:text-red-200">Avertissement verbal pour la première infraction.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-red-200 dark:bg-red-800/40 text-red-700 dark:text-red-300 flex items-center justify-center text-xs font-bold">2</span>
+<p class="text-sm text-red-900 dark:text-red-200">Amende de 10.000 FCFA pour récidive.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-red-200 dark:bg-red-800/40 text-red-700 dark:text-red-300 flex items-center justify-center text-xs font-bold">3</span>
+<p class="text-sm text-red-900 dark:text-red-200">Exclusion définitive du marché SAEG.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="mt-8">
+<button class="w-full bg-primary hover:bg-green-800 text-white font-semibold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 group">
+<span class="material-icons-round group-hover:scale-110 transition-transform">check_circle</span>
+                J'ai lu et j'accepte la charte
+            </button>
+<p class="text-center text-xs text-gray-400 mt-4">Dernière mise à jour: Octobre 2023</p>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full bg-white/90 dark:bg-gray-900/90 blur-backdrop border-t border-gray-200 dark:border-gray-800 ios-bottom-padding z-50">
+<div class="flex justify-around items-center pt-3 pb-2">
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-icons-round text-2xl">home</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-icons-round text-2xl">rule</span>
+<span class="text-[10px] font-medium">Charte</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-icons-round text-2xl">storefront</span>
+<span class="text-[10px] font-medium">Marchés</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-icons-round text-2xl">account_circle</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</div>
+</nav>
+<script>
+        // Simple dark mode toggle for testing (optional, remove in production if system preference is enough)
+        // Checks system preference initially
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+
+</body></html>

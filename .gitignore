@@ -1,0 +1,8 @@
+.next
+.next_corrupt_*
+node_modules
+coverage
+playwright-report
+test-results
+*.log
+.DS_Store
